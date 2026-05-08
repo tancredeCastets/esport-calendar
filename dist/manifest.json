@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Esport Calendar",
+  "version": "1.0",
+  "description": "Calendrier de matchs et tournois esport",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Esport Calendar"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "alarms", "notifications"],
+  "host_permissions": [
+    "http://localhost:11434/*",
+    "https://*/*",
+    "http://*/*"
+  ],
+  "icons": {
+    "48": "icons/icon48.png"
+  }
+}
